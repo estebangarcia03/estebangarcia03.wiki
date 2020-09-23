@@ -1,0 +1,1 @@
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.123rf.com%2Fphoto_59046463_integrated-circuit-on-the-pcb.html&psig=AOvVaw33audskvWe8Tp1ACzlyAlR&ust=1600914536561000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMCjyvud_usCFQAAAAAdAAAAABAO)Welcome to the estebangarcia03 wiki!
